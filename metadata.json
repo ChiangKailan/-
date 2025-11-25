@@ -1,0 +1,5 @@
+{
+  "name": "MathVerse: Omni-Modal Mathematician",
+  "description": "An advanced mathematical exploration platform using Gemini 3 Pro and Veo. Solve complex proofs with Thinking mode, visualize concepts with Image Generation, animate graphs with Veo, and analyze handwritten notes.",
+  "requestFramePermissions": []
+}
